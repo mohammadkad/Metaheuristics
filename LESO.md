@@ -1,9 +1,3 @@
-- 12/14/2026
-- Lattice Electrical Storm Optimization (LESO)
-- Our new algorithm, LESO
-- A MEALPY-compatible variant of Electrical Storm Optimization (ESO)
-- Mohammad Kadkhodaei.
-
 # Benchmark Results
 
 ## Average Ranking Across Benchmark Functions
@@ -17,3 +11,10 @@
 | GWO | 5 | 4 | 3 | 4 | 5 | 4 | 4.17 |
 
 **Note:** Lower rank is better. Bold indicates the best rank per function and overall average.
+
+### Author:
+- Mohammad Kadkhodaei.
+- 12/14/2026
+- Lattice Electrical Storm Optimization (LESO)
+- A MEALPY-compatible variant of Electrical Storm Optimization (ESO)
+
